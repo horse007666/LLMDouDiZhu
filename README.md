@@ -17,6 +17,31 @@
 - Python 3.10 或更高版本。
 - 使用 Tkinter，无需安装第三方运行依赖。Windows 官方 Python 默认包含 Tkinter。
 
+## 安装 Python 环境（Windows）
+
+1. 打开 [Python 官方下载页面](https://www.python.org/downloads/)，下载 Python 3.10 或更高版本的 Windows 安装程序。
+2. 运行安装程序，勾选 **Add python.exe to PATH**，再点击 **Install Now**。如果选择自定义安装，请保留 **pip** 和 **tcl/tk and IDLE** 组件，后者提供游戏所需的 Tkinter。
+3. 安装完成后关闭并重新打开 PowerShell，执行以下命令检查 Python 和 Tkinter：
+
+```powershell
+python --version
+python -c "import tkinter; print('Tkinter 可用')"
+```
+
+如果终端提示找不到 `python`，可以尝试 `py --version`；若仍无法使用，请重新运行安装程序，选择修改安装并配置 PATH。使用 `py` 启动时，将后文中的 `python` 替换为 `py` 即可。
+
+### 创建虚拟环境（可选）
+
+虚拟环境不是运行本项目的必要条件，但可以用来隔离不同项目的 Python 环境。在项目根目录执行：
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python --version
+```
+
+看到命令行前出现 `(.venv)` 即表示虚拟环境已激活。需要退出时执行 `deactivate`。
+
 ## 启动游戏
 
 在项目根目录执行：
