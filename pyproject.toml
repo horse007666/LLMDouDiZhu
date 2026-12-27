@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doudizhu-tk"
+version = "1.0.0"
+description = "使用 Python Tkinter 实现的单机斗地主游戏"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+authors = [{ name = "DouDiZhu Contributors" }]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Games/Entertainment",
+]
+
+[project.scripts]
+doudizhu = "doudizhu.ui:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["doudizhu*"]
+exclude = ["tests*"]
